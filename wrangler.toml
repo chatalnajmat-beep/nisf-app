@@ -1,0 +1,15 @@
+name = "nisf-app"
+main = "nisf-worker.js"
+compatibility_date = "2026-01-01"
+
+[[durable_objects.bindings]]
+name = "QUEUE"
+class_name = "Queue"
+
+[[durable_objects.bindings]]
+name = "ROOMS"
+class_name = "Room"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Queue", "Room"]
